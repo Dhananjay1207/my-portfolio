@@ -15,8 +15,14 @@
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid #ffffff12;
-}
 
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: #0b0614;
+}
 .logo {
   font: 700 30px 'Space Grotesk';
 }
@@ -915,4 +921,11 @@
     width: 100%;
     justify-content: center;
   }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 100px;
 }
